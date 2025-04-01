@@ -1,6 +1,6 @@
 Welcome to the group5-finance-tracking-app wiki!
 
-**Status Report 1**
-1. We prepped the development server for testing and specified developement conditions.
-2. Our next tasks will probably be to change the project's name, assign a group member to review and merge pull requests, deploy Electron and React releases for the project, and make a conversion of the project for React Native.
-3. One of our obstacles was that we originally tried to make React and Electron conversions immediately, but we realized that we should focus on the 
+**Status Report 1 (3 weeks ago)** 
+1. We set up the React/Electron project for development. We cleaned up the README documentation and specified contribution steps/rules.
+2. Our next task is to finish a prototype...
+3. One obstacle is the complexity of the concept of contributing and changes as a team. For all future changes, we will make a detailed status report and make sure that everyone is on the same page.
