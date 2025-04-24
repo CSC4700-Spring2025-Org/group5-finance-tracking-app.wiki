@@ -11,3 +11,21 @@ Documentation: Initial Marketecture and Process View Diagrams have been created 
 Framework: Team has familiarized themselves with React and Electron. Work has begun on the UI, as well as sample features such as financial visualization tools, financial calculation features, and log in methods (0Auth is being considered for use)
 2. In the up coming week, we will be finalizing the design of our prototype, and integrating visualization and calculation features and working on the slide show accompanying our product. 
 3. Some members have had problems setting up electron. A guides has been added to the read me. Some members have had issues merging their code with what is already written. We discussed a solution at the end of class 4/8.
+
+Project Retrospective
+
+1. Merges and branches were handled well after thinking that would be hard to manage
+Thorough manual testing proved helpful
+Electron & React worked well for our needs, 
+AI coding was relatively painless.
+Electron was great for main testing, no compiling over and over again
+
+2. We felt a bit siloed into our roles, with the majority of coding done by some members of the group, and the organization & documentation being completed by other members of the group. 
+Poor time management with other course loads led to some last minute work. This may have been mitigated by more frequent use of the Kanban board. 
+
+3. Other tech stacks may have been better for local use or performing complex calculations quickly
+
+4. Learned a lot about electron, a library not all members of the group were familiar with
+
+5. Group remember are unlikely to use this project for a senior project. However, one member (Chris) may do something similar using a different tech stack.
+No one is opposed to other group members using the project.  
